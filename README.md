@@ -1,1 +1,1 @@
-# Groq Hosted Chatbot
+# Groq Hosted SQL Chatbot
